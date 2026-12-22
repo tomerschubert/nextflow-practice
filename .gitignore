@@ -1,0 +1,7 @@
+work/
+.nextflow*
+results/
+rnaseq_results/
+rnaseq-3.28.0/
+ref/
+.DS_Store

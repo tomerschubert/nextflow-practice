@@ -1,0 +1,5 @@
+sample,fastq_1,fastq_2,strandedness
+control_A,/Users/tomerschubert/yeast-rnaseq/data/raw/SRR25248677.fastq.gz,,auto
+control_B,/Users/tomerschubert/yeast-rnaseq/data/raw/SRR25248676.fastq.gz,,auto
+heatshock_A,/Users/tomerschubert/yeast-rnaseq/data/raw/SRR25248679.fastq.gz,,auto
+heatshock_B,/Users/tomerschubert/yeast-rnaseq/data/raw/SRR25248678.fastq.gz,,auto
